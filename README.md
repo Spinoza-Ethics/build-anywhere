@@ -2,7 +2,7 @@ Subscribe to Mod on Steam: https://steamcommunity.com/sharedfiles/filedetails/?i
 
 or
 
-Copy ALL text in buildanywhere.sqf and paste in game debug menu.
+Copy ALL text from buildanywhere.sqf and paste in game debug menu.
 
 *Activate With Scroll Wheel.*
 
