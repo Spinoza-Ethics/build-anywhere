@@ -4,7 +4,7 @@ or
 
 Copy ALL text in buildanywhere.sqf and paste in game debug menu.
 
-*Activate With Scroll Wheel*
+*Activate With Scroll Wheel.*
 
 Enjoy!
 
